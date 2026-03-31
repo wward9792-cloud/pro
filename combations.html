@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المسابقات | غاردنز</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="comp.css">
+  
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">🌿 <span>غاردنز</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="boxes.html">الصناديق</a></li>
+      <li><a href="order.html">الحجز والشراء</a></li>
+      <li><a href="combations.html" class="active">المسابقات</a></li>
+      <li><a href="survey.html">استطلاع الرأي</a></li>
+      <li><a href="chat.html">المحادثة</a></li>
+      <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 الرئيسية</a><a href="boxes.html">📦 الصناديق</a>
+    <a href="order.html">🛒 الحجز والشراء</a><a href="competitions.html">🏆 المسابقات</a>
+    <a href="survey.html">📊 استطلاع الرأي</a><a href="chat.html">💬 المحادثة</a>
+    <a href="contact.html">📞 تواصل معنا</a>
+  </div>
+
+  <div class="page-header">
+    <h1>مسابقات <em>غاردنز</em></h1>
+    <p>شارك، أبدع، وافوز بجوائز قيمة من عالم البستنة المميز.</p>
+  </div>
+
+  <main>
+  <div class="comp-section">
+    <!-- Countdown -->
+    <div class="countdown">
+      <div class="countdown-title">⏳ العد التنازلي لمسابقة التصوير</div>
+      <div class="countdown-blocks">
+        <div class="c-block"><div class="c-num" id="d1">00</div><div class="c-label">يوم</div></div>
+        <div class="c-block"><div class="c-num" id="h1">00</div><div class="c-label">ساعة</div></div>
+        <div class="c-block"><div class="c-num" id="m1">00</div><div class="c-label">دقيقة</div></div>
+        <div class="c-block"><div class="c-num" id="s1">00</div><div class="c-label">ثانية</div></div>
+      </div>
+    </div>
+
+    <div class="comp-grid">
+      <!-- Comp 1 -->
+      <article class="comp-card">
+        <div class="comp-card-img" ><img src="img/images.jpg" alt=""></div>
+        
+        <div class="comp-card-body">
+          <div class="status-badge badge-open"><span class="pulse-dot"></span> مفتوحة الآن</div>
+          <h2 class="comp-title">مسابقة أجمل صورة بستنة 🌿</h2>
+          <p class="comp-desc">التقط أجمل صورة لحديقتك أو نباتاتك وشاركها معنا. أفضل صورة تعبّر عن روح البستنة تفوز بجوائز رائعة!</p>
+          <div class="comp-meta">
+            <div class="meta-item">📅 <span>مفتوحة منذ: 1 مارس 2026</span></div>
+            <div class="meta-item">⏰ <span>ينتهي: 30 أبريل 2026</span></div>
+            <div class="meta-item">👥 <span>مفتوح للجميع</span></div>
+          </div>
+          <a href="contact.html" class="btn-enter">📷 شارك الآن</a>
+        </div>
+        <div class="prizes-section">
+          <div class="prizes-title">🏆 الجوائز</div>
+          <div class="prizes-list">
+            <span class="prize-item prize-gold">🥇 اشتراك 6 أشهر مجاني</span>
+            <span class="prize-item prize-silver">🥈 كوبون 50 دينار</span>
+            <span class="prize-item prize-bronze">🥉 صندوق Flourish</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Comp 2 -->
+      <article class="comp-card">
+        <div class="comp-card-img">
+          <img src="img/images (1).jpg" alt="">
+        </div>
+
+        <div class="comp-card-body">
+          <div class="status-badge badge-upcoming">⏳ قريباً</div>
+          <h2 class="comp-title">مسابقة أفضل حديقة مفتوحة 🌿</h2>
+          <p class="comp-desc">هل لديك حديقة تفخر بها؟ شاركنا صور حديقتك المفتوحة وأثبت أنك تستحق لقب أفضل بستاني!</p>
+          <div class="comp-meta">
+            <div class="meta-item">📅 <span>يفتح: 15 أبريل 2026</span></div>
+            <div class="meta-item">⏰ <span>ينتهي: 31 مايو 2026</span></div>
+            <div class="meta-item">👥 <span>للمشتركين فقط</span></div>
+          </div>
+          <button class="btn-notify" onclick="notify(this)">🔔 أشعرني عند الافتتاح</button>
+        </div>
+        <div class="prizes-section">
+          <div class="prizes-title">🏆 الجوائز</div>
+          <div class="prizes-list">
+            <span class="prize-item prize-gold">🥇 اشتراك سنة مجاني</span>
+            <span class="prize-item prize-silver">🥈 كوبون 100 دينار</span>
+            <span class="prize-item prize-bronze">🥉 صندوق مخصص</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Comp 3 -->
+      <article class="comp-card">
+        <div class="comp-card-img">
+          <img src="img/images (2).jpg" alt="">
+        </div>
+        <div class="comp-card-body">
+          <div class="status-badge badge-upcoming">⏳ قريباً</div>
+          <h2 class="comp-title">مسابقة دفتر النبات الأجمل 📖</h2>
+          <p class="comp-desc">وثّق رحلة نباتاتك في دفتر مميز وشاركه معنا! أفضل توثيق من حيث التنظيم والإبداع يفوز.</p>
+          <div class="comp-meta">
+            <div class="meta-item">📅 <span>يفتح: 1 يونيو 2026</span></div>
+            <div class="meta-item">⏰ <span>ينتهي: 31 يوليو 2026</span></div>
+            <div class="meta-item">👥 <span>مفتوح للجميع</span></div>
+          </div>
+          <button class="btn-notify" onclick="notify(this)">🔔 أشعرني عند الافتتاح</button>
+        </div>
+        <div class="prizes-section">
+          <div class="prizes-title">🏆 الجوائز</div>
+          <div class="prizes-list">
+            <span class="prize-item prize-gold">🥇 كيت بستنة كامل</span>
+            <span class="prize-item prize-silver">🥈 صندوق Flourish</span>
+            <span class="prize-item prize-bronze">🥉 كتب بستنة مميزة</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Comp 4 -->
+      <article class="comp-card">
+        <div class="comp-card-img" >
+           <img src="img/images (3).jpg" alt="">
+          </div>
+        <div class="comp-card-body">
+          <div class="status-badge badge-open"><span class="pulse-dot"></span> مفتوحة الآن</div>
+          <h2 class="comp-title">مسابقة وصفة الخضار الغريب 🥕</h2>
+          <p class="comp-desc">ماذا ستصنع من خضار Oddbox غير المعتادة؟ شاركنا وصفتك الإبداعية وأثبت أن الشكل ليس معياراً للذوق!</p>
+          <div class="comp-meta">
+            <div class="meta-item">📅 <span>مفتوحة منذ: 1 يناير 2026</span></div>
+            <div class="meta-item">⏰ <span>ينتهي: 30 أبريل 2026</span></div>
+            <div class="meta-item">👥 <span>123 مشارك</span></div>
+          </div>
+          <a href="contact.html" class="btn-enter">✏️ شارك الآن</a>
+        </div>
+        <div class="prizes-section">
+          <div class="prizes-title">🏆 الجوائز</div>
+          <div class="prizes-list">
+            <span class="prize-item prize-gold">🥇 نشر الوصفة على موقعنا</span>
+            <span class="prize-item prize-silver">🥈 صندوق Oddbox شهرين</span>
+            <span class="prize-item prize-bronze">🥉 كوبون 30 دينار</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- RULES -->
+    <div class="rules-section">
+      <h2>📋 قواعد المشاركة</h2>
+      <div class="rules-grid">
+        <div class="rule-item"><div class="rule-num">01</div><p class="rule-text">يجب أن تكون مشتركاً في أحد صناديق غاردنز للمشاركة في معظم المسابقات. بعضها مفتوح للعام.</p></div>
+        <div class="rule-item"><div class="rule-num">02</div><p class="rule-text">يجب أن تكون جميع الصور والمحتويات المقدمة أصلية ومن تصوير المشارك شخصياً.</p></div>
+        <div class="rule-item"><div class="rule-num">03</div><p class="rule-text">يحق لغاردنز نشر المشاركات الفائزة على منصاتها الرسمية مع الإشارة إلى أصحابها.</p></div>
+        <div class="rule-item"><div class="rule-num">04</div><p class="rule-text">تُعلن نتائج المسابقات خلال أسبوعين من انتهاء المدة عبر البريد الإلكتروني.</p></div>
+        <div class="rule-item"><div class="rule-num">05</div><p class="rule-text">مشاركة واحدة فقط لكل مشارك في كل مسابقة. قد يؤدي تعدد المشاركات إلى الاستبعاد.</p></div>
+        <div class="rule-item"><div class="rule-num">06</div><p class="rule-text">قرار لجنة التحكيم نهائي ولا يقبل الطعن. الأولوية للجودة والإبداع والأصالة.</p></div>
+      </div>
+    </div>
+  </div>
+  </main>
+
+  <!-- Upload Section -->
+  <div style="max-width:1200px;margin:0 auto;padding:0 2rem 4rem;">
+    <div style="background:var(--white);border-radius:24px;padding:3rem;border:2px dashed var(--clay);text-align:center;box-shadow:0 4px 20px rgba(0,0,0,0.06);">
+      <div style="font-size:3rem;margin-bottom:1rem;">📸</div>
+      <h2 style="font-size:1.6rem;font-weight:900;color:var(--charcoal);margin-bottom:0.5rem;">شارك صورتك معنا</h2>
+      <p style="color:var(--text-soft);font-size:0.93rem;line-height:1.8;margin-bottom:2rem;">ارفع صورتك للمسابقة وكن جزءاً من مجتمع غاردنز المبدع</p>
+
+      <label for="photoUpload" id="uploadLabel" style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0.8rem;background:var(--sand);border:2px dashed var(--sand-dark);border-radius:18px;padding:2.5rem;cursor:pointer;transition:all 0.3s;min-height:160px;">
+        <span style="font-size:2.5rem;" id="uploadIcon">☁️</span>
+        <span style="font-weight:700;color:var(--clay);font-size:0.95rem;" id="uploadText">اضغط لاختيار الصور</span>
+        <span style="color:var(--text-soft);font-size:0.8rem;">PNG, JPG, WEBP – بحد أقصى 10MB</span>
+      </label>
+      <input type="file" id="photoUpload" accept="image/*" multiple style="display:none;" onchange="handleFiles(this)" />
+
+      <div id="previewContainer" style="display:none;margin-top:1.5rem;">
+        <div id="previewGrid" style="display:flex;flex-wrap:wrap;gap:0.8rem;justify-content:center;margin-bottom:1rem;"></div>
+        <p id="fileCount" style="color:var(--text-soft);font-size:0.85rem;margin-bottom:0.5rem;"></p>
+      </div>
+
+      <button onclick="submitPhotos()" id="submitBtn" style="display:inline-block;background:var(--clay);color:var(--white);padding:0.85rem 2.5rem;border-radius:50px;font-size:1rem;font-weight:700;border:none;cursor:pointer;transition:all 0.3s;box-shadow:0 4px 15px rgba(181,69,27,0.3);font-family:'Cairo',sans-serif;margin-top:1.5rem;">
+        إرسال المشاركة 🚀
+      </button>
+    </div>
+  </div>
+
+  <!-- Thank You Modal -->
+  <div id="thankYouModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.6);z-index:9999;align-items:center;justify-content:center;">
+    <div style="background:var(--white);border-radius:28px;padding:3.5rem 3rem;text-align:center;max-width:420px;width:90%;animation:popIn 0.4s ease;box-shadow:0 20px 60px rgba(0,0,0,0.2);">
+      <div style="font-size:4rem;margin-bottom:1rem;">🎉</div>
+      <h3 style="font-size:1.7rem;font-weight:900;color:var(--charcoal);margin-bottom:0.8rem;">شكراً لك على مشاركتك!</h3>
+      <p style="color:var(--text-soft);font-size:0.95rem;line-height:1.8;margin-bottom:2rem;">تم استلام صورتك بنجاح. سيقوم فريق غاردنز بمراجعتها وسنتواصل معك قريباً 🌿</p>
+      <button onclick="closeModal()" style="background:var(--clay);color:var(--white);border:none;padding:0.75rem 2rem;border-radius:50px;font-size:0.95rem;font-weight:700;cursor:pointer;font-family:'Cairo',sans-serif;">
+        حسناً، شكراً! ✅
+      </button>
+    </div>
+  </div>
+
+  <footer><p>© 2025 <span>غاردنز</span> – جميع الحقوق محفوظة 🌿</p></footer>
+
+   <script src="script.js"></script>
+</body>
+</html>

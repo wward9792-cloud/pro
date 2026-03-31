@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل معنا | غاردنز</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="nav-logo">🌿 <span>غاردنز</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="boxes.html">الصناديق</a></li>
+      <li><a href="order.html">الحجز والشراء</a></li>
+      <li><a href="combations.html">المسابقات</a></li>
+      <li><a href="survey.html">استطلاع الرأي</a></li>
+      <li><a href="chat.html">المحادثة</a></li>
+      <li><a href="contact.html" class="active nav-cta">تواصل معنا</a></li>
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 الرئيسية</a>
+    <a href="boxes.html">📦 الصناديق</a>
+    <a href="order.html">🛒 الحجز والشراء</a>
+    <a href="competitions.html">🏆 المسابقات</a>
+    <a href="survey.html">📊 استطلاع الرأي</a>
+    <a href="chat.html">💬 المحادثة</a>
+    <a href="contact.html">📞 تواصل معنا</a>
+  </div>
+
+  <!-- HEADER -->
+  <div class="page-header">
+    <div class="header-badge">📞 تواصل معنا</div>
+    <h1>نحن هنا<br><em>دائماً لك</em></h1>
+    <p>استفسار؟ طلب مخصص؟ أو حتى مجرد كلمة شكر – فريقنا يسمع لك ويرد خلال 24 ساعة.</p>
+    <div class="header-line"></div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <main>
+  <div class="contact-section">
+    <div class="contact-grid">
+
+      <!-- INFO SIDE -->
+      <div class="info-side">
+        <h2>وسائل التواصل</h2>
+        <div class="info-cards">
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">📞</div>
+            <div>
+              <div class="info-label">هاتف</div>
+              <div class="info-value">0770030241</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">📧</div>
+            <div>
+              <div class="info-label">بريد إلكتروني</div>
+              <div class="info-value">bodymqabany@gmail.com</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">📍</div>
+            <div>
+              <div class="info-label">العنوان</div>
+              <div class="info-value">عمّان، الأردن – شارع الرينبو، مبنى 15</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">💬</div>
+            <div>
+              <div class="info-label">محادثة مباشرة</div>
+              <div class="info-value"><a href="chat.html">تحدث مع فريقنا الآن</a></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hours-card" role="region" aria-label="ساعات العمل">
+          <h3>⏰ ساعات العمل</h3>
+          <div class="hour-row">
+            <span class="hour-day">الأحد – الخميس</span>
+            <span class="hour-time">9:00 – 17:00</span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">الجمعة</span>
+            <span class="hour-time">10:00 – 14:00</span>
+          </div>
+          <div class="hour-row">
+            <span class="hour-day">السبت</span>
+            <span class="hour-time closed">مغلق</span>
+          </div>
+        </div>
+
+        <div class="social-mini" aria-label="وسائل التواصل الاجتماعي">
+          <h3>🌐 تابعنا</h3>
+          <div class="social-grid">
+            <a href="#" class="social-btn" aria-label="إنستغرام غاردنز">📸 Instagram</a>
+            
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM SIDE -->
+      <div class="form-side">
+        <div class="form-header">
+          <h2>أرسل رسالتك</h2>
+          <p>هل لديك استفسار عن صناديقنا، طلب مخصص للشركات، أو تريد المزيد من المعلومات؟ نرد خلال 24 ساعة.</p>
+        </div>
+
+        <form id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group" id="fg-name">
+              <label for="cname">الاسم الكامل <span class="req">*</span></label>
+              <input type="text" id="cname" name="name" required placeholder="محمد العلي" autocomplete="name" />
+              <div class="error-hint">الرجاء إدخال اسمك</div>
+            </div>
+            <div class="form-group" id="fg-email">
+              <label for="cemail">البريد الإلكتروني <span class="req">*</span></label>
+              <input type="email" id="cemail" name="email" required placeholder="name@email.com" autocomplete="email" />
+              <div class="error-hint">الرجاء إدخال بريد إلكتروني صحيح</div>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cphone">رقم الهاتف</label>
+              <input type="tel" id="cphone" name="phone" placeholder="+962 7X XXX XXXX" autocomplete="tel" />
+            </div>
+            <div class="form-group" id="fg-subject">
+              <label for="csubject">موضوع الرسالة <span class="req">*</span></label>
+              <select id="csubject" name="subject" required>
+                <option value="">اختر الموضوع</option>
+                <option value="inquiry">استفسار عام</option>
+                <option value="custom">طلب صندوق مخصص</option>
+                <option value="corporate">صناديق الشركات</option>
+                <option value="gift">صناديق الهدايا</option>
+                <option value="support">دعم فني</option>
+                <option value="complaint">شكوى أو ملاحظة</option>
+                <option value="other">أخرى</option>
+              </select>
+              <div class="error-hint">الرجاء اختيار الموضوع</div>
+            </div>
+          </div>
+          <div class="form-group" id="fg-msg">
+            <label for="cmsg">رسالتك <span class="req">*</span></label>
+            <textarea id="cmsg" name="message" required maxlength="1000"
+              placeholder="اكتب رسالتك بالتفصيل هنا... كل ما تحتاجه نحن هنا للمساعدة 🌱"></textarea>
+            <div class="char-hint"><span id="charCount">0</span> / 1000 حرف</div>
+            <div class="error-hint">الرجاء كتابة رسالتك</div>
+          </div>
+          <button type="submit" class="submit-btn" id="submitBtn">
+            <span class="btn-icon">📩</span>
+            <span class="btn-text">إرسال الرسالة</span>
+            <div class="spinner"></div>
+          </button>
+        </form>
+
+        <div class="success-msg" id="contactSuccess" role="alert" aria-live="assertive">
+          <span class="success-icon">✅</span>
+          <h2>تم الإرسال بنجاح!</h2>
+          <p>شكراً على تواصلك معنا.<br>سيرد عليك فريقنا خلال 24 ساعة على بريدك الإلكتروني.</p>
+          <a href="index.html" class="back-btn">🏠 العودة للرئيسية</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  </main>
+
+  <footer>
+    <p>© 2025 <span>غاردنز</span> – جميع الحقوق محفوظة 🌿</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

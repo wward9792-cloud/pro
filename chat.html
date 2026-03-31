@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحادثة | غاردنز</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="chat.css">
+  
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">🌿 <span>غاردنز</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="boxes.html">الصناديق</a></li>
+      <li><a href="order.html">الحجز والشراء</a></li>
+      <li><a href="combations.html">المسابقات</a></li>
+      <li><a href="survey.html">استطلاع الرأي</a></li>
+      <li><a href="chat.html" class="active">المحادثة</a></li>
+      <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 الرئيسية</a><a href="boxes.html">📦 الصناديق</a>
+    <a href="order.html">🛒 الحجز والشراء</a><a href="competitions.html">🏆 المسابقات</a>
+    <a href="survey.html">📊 استطلاع الرأي</a><a href="chat.html">💬 المحادثة</a>
+    <a href="contact.html">📞 تواصل معنا</a>
+  </div>
+
+  <main style="margin-top:68px;flex:1;display:flex;flex-direction:column;">
+  <div class="chat-wrapper" style="margin-top:0;">
+    <div class="chat-header">
+      <div class="agent-avatar">🌿</div>
+      <div class="agent-info">
+        <h2>فريق غاردنز</h2>
+        <div class="agent-status"><span class="status-dot"></span><span>متاح الآن</span></div>
+        <p>مستشار البستنة والصناديق</p>
+      </div>
+    </div>
+
+    <div class="messages-area" id="messagesArea" role="log" aria-live="polite">
+      <div class="msg agent">
+        <div class="msg-avatar">🌿</div>
+        <div>
+          <div class="msg-bubble">مرحباً بك في غاردنز! 🌱 أنا هنا لمساعدتك في اختيار الصندوق المناسب أو الإجابة على أي استفسار. كيف أقدر أساعدك اليوم؟</div>
+          <div class="msg-time">الآن</div>
+        </div>
+      </div>
+      <div class="msg agent">
+        <div class="msg-avatar">🌿</div>
+        <div>
+          <div class="msg-bubble">يمكنك أن تسألني عن صناديقنا الثلاثة (Oddbox، Flourish، Cottage)، الأسعار، التوصيل، أو أي شيء يتعلق بالبستنة! 🌻</div>
+          <div class="msg-time">الآن</div>
+        </div>
+      </div>
+      <div class="typing-indicator" id="typingIndicator">
+        <div class="msg-avatar" style="background:var(--clay);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;">🌿</div>
+        <div class="typing-bubble"><div class="dots"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div></div>
+      </div>
+    </div>
+
+    <div class="quick-replies" role="group">
+      <button class="quick-btn" onclick="sendQuick(this)">📦 ما هي الصناديق المتاحة؟</button>
+      <button class="quick-btn" onclick="sendQuick(this)">💰 ما هي الأسعار؟</button>
+      <button class="quick-btn" onclick="sendQuick(this)">🚚 كيف يتم التوصيل؟</button>
+      <button class="quick-btn" onclick="sendQuick(this)">🎁 هل يوجد صناديق هدايا؟</button>
+      <button class="quick-btn" onclick="sendQuick(this)">📅 كيف أشترك؟</button>
+    </div>
+
+    <div class="chat-input-area">
+      <textarea class="chat-input" id="chatInput" placeholder="اكتب رسالتك هنا..." rows="1" onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+      <button class="send-btn" onclick="sendMessage()" aria-label="إرسال">✉️</button>
+    </div>
+  </div>
+  </main>
+
+  <footer><p>© 2025 <span style="color:var(--clay-light);">غاردنز</span> – جميع الحقوق محفوظة 🌿</p></footer>
+
+   <script src="script.js"></script>
+</body>
+</html>

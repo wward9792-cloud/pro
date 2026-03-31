@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الحجز والشراء | غاردنز</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="order.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">🌿 <span>غاردنز</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="boxes.html">الصناديق</a></li>
+      <li><a href="order.html" class="active">الحجز والشراء</a></li>
+      <li><a href="combations.html">المسابقات</a></li>
+      <li><a href="survey.html">استطلاع الرأي</a></li>
+      <li><a href="chat.html">المحادثة</a></li>
+      <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 الرئيسية</a><a href="boxes.html">📦 الصناديق</a>
+    <a href="order.html">🛒 الحجز والشراء</a><a href="competitions.html">🏆 المسابقات</a>
+    <a href="survey.html">📊 استطلاع الرأي</a><a href="chat.html">💬 المحادثة</a>
+    <a href="contact.html">📞 تواصل معنا</a>
+  </div>
+
+  <div class="page-header">
+    <h1>الحجز و<em>الشراء</em></h1>
+    <p>اختر صندوقك المفضل واشترك اليوم لتبدأ رحلتك في عالم البستنة.</p>
+  </div>
+
+  <main>
+  <div class="order-section">
+    <form id="orderForm" novalidate>
+      <div class="step">
+        <div class="step-header"><div class="step-num">1</div><h2 class="step-title">اختر صندوقك</h2></div>
+        <div class="box-selector" role="radiogroup">
+          <div class="box-option selected" data-box="oddbox" data-price="15" onclick="selectBox(this)" tabindex="0" role="radio" aria-checked="true">
+            <div class="box-opt-emoji">🥦</div>
+            <div class="box-opt-name">Oddbox</div>
+            <div class="box-opt-freq">أسبوعي</div>
+            <div class="box-opt-price">15 دينار</div>
+          </div>
+          <div class="box-option" data-box="flourish" data-price="45" onclick="selectBox(this)" tabindex="0" role="radio" aria-checked="false">
+            <div class="box-opt-emoji">🌻</div>
+            <div class="box-opt-name">Flourish</div>
+            <div class="box-opt-freq">موسمي</div>
+            <div class="box-opt-price">45 دينار</div>
+          </div>
+          <div class="box-option" data-box="cottage" data-price="25" onclick="selectBox(this)" tabindex="0" role="radio" aria-checked="false">
+            <div class="box-opt-emoji">🌸</div>
+            <div class="box-opt-name">Cottage</div>
+            <div class="box-opt-freq">شهري</div>
+            <div class="box-opt-price">25 دينار</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-header"><div class="step-num">2</div><h2 class="step-title">مدة الاشتراك</h2></div>
+        <div class="duration-selector">
+          <button type="button" class="duration-opt selected" data-months="1" data-discount="0" onclick="selectDuration(this)">شهر واحد</button>
+          <button type="button" class="duration-opt" data-months="3" data-discount="5" onclick="selectDuration(this)">3 أشهر (5% خصم)</button>
+          <button type="button" class="duration-opt" data-months="6" data-discount="10" onclick="selectDuration(this)">6 أشهر (10% خصم)</button>
+          <button type="button" class="duration-opt" data-months="12" data-discount="15" onclick="selectDuration(this)">سنة كاملة (15% خصم)</button>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-header"><div class="step-num">3</div><h2 class="step-title">بياناتك</h2></div>
+        <div class="order-form">
+          <div class="form-row">
+            <div class="form-group"><label for="fname">الاسم الأول *</label><input type="text" id="fname" name="fname" required placeholder="أحمد" autocomplete="given-name" /></div>
+            <div class="form-group"><label for="lname">اسم العائلة *</label><input type="text" id="lname" name="lname" required placeholder="الأحمد" autocomplete="family-name" /></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label for="email">البريد الإلكتروني *</label><input type="email" id="email" name="email" required placeholder="example@email.com" autocomplete="email" /></div>
+            <div class="form-group"><label for="phone">رقم الهاتف *</label><input type="tel" id="phone" name="phone" required placeholder="+962 79 XXX XXXX" autocomplete="tel" /></div>
+          </div>
+          <div class="form-group"><label for="address">عنوان التوصيل *</label><input type="text" id="address" name="address" required placeholder="الشارع، الحي، المدينة" autocomplete="street-address" /></div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="city">المدينة *</label>
+              <select id="city" name="city" required>
+                <option value="">اختر مدينتك</option>
+                <option>عمّان</option><option>إربد</option><option>الزرقاء</option>
+                <option>البلقاء</option><option>مادبا</option><option>الكرك</option>
+                <option>السلط</option><option>العقبة</option><option>جرش</option><option>عجلون</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="type">نوع الاشتراك</label>
+              <select id="type" name="type">
+                <option value="personal">شخصي</option>
+                <option value="gift">هدية</option>
+                <option value="corporate">مؤسسي</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group"><label for="notes">ملاحظات إضافية</label><textarea id="notes" name="notes" placeholder="أي تعليمات خاصة للتوصيل..."></textarea></div>
+
+          <div class="order-summary" aria-live="polite">
+            <h3>📋 ملخص الطلب</h3>
+            <div class="summary-row"><span class="summary-label">الصندوق</span><span class="summary-value" id="sum-box">Oddbox 🥦</span></div>
+            <div class="summary-row"><span class="summary-label">المدة</span><span class="summary-value" id="sum-duration">شهر واحد</span></div>
+            <div class="summary-row"><span class="summary-label">الخصم</span><span class="summary-value" id="sum-discount">0%</span></div>
+            <div class="summary-row"><span class="summary-label">الإجمالي</span><span class="summary-value" id="sum-total">15 دينار</span></div>
+          </div>
+          <button type="submit" class="submit-btn">🌿 تأكيد الطلب والحجز</button>
+        </div>
+      </div>
+    </form>
+
+    <div class="success-msg" id="successMsg" role="alert">
+      <div style="font-size:4rem;margin-bottom:1rem;">🎉</div>
+      <h2>تم استلام طلبك بنجاح!</h2>
+      <p>شكراً لك على الاشتراك في غاردنز. سيتواصل معك فريقنا خلال 24 ساعة لتأكيد الطلب.</p>
+      <a href="index.html">← العودة للرئيسية</a>
+    </div>
+  </div>
+  </main>
+
+  <footer><p>© 2025 <span>غاردنز</span> – جميع الحقوق محفوظة 🌿</p></footer>
+
+   <script src="script.js"></script> 
+
+</body>
+</html>

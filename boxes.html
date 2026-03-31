@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>الصناديق | غاردنز</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="boxes.css">
+  
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">🌿 <span>غاردنز</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">الرئيسية</a></li>
+      <li><a href="boxes.html" class="active">الصناديق</a></li>
+      <li><a href="order.html">الحجز والشراء</a></li>
+      <li><a href="combations.html">المسابقات</a></li>
+      <li><a href="survey.html">استطلاع الرأي</a></li>
+      <li><a href="chat.html">المحادثة</a></li>
+      <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 الرئيسية</a><a href="boxes.html">📦 الصناديق</a>
+    <a href="order.html">🛒 الحجز والشراء</a><a href="competitions.html">🏆 المسابقات</a>
+    <a href="survey.html">📊 استطلاع الرأي</a><a href="chat.html">💬 المحادثة</a>
+    <a href="contact.html">📞 تواصل معنا</a>
+  </div>
+
+  <div class="page-header">
+    <h1>صناديقنا <em>الثلاثة</em></h1>
+    <p>كل صندوق قصة مختلفة مع الطبيعة – اكتشف الذي يناسبك.</p>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-inner">
+      <button class="filter-btn active" onclick="scrollToBox('oddbox',this)">🥦 Oddbox</button>
+      <button class="filter-btn" onclick="scrollToBox('flourish',this)">🌻 Flourish</button>
+      <button class="filter-btn" onclick="scrollToBox('cottage',this)">🌸 Cottage</button>
+      <button class="filter-btn" onclick="scrollToBox('custom',this)">🎁 مخصص</button>
+    </div>
+  </div>
+
+  <main>
+  <div class="boxes-container">
+
+    <!-- ODDBOX -->
+    <div class="box-section" id="oddbox">
+      <div class="big-box">
+        <div class="big-box-header">
+          <div class="big-box-visual" style="background:linear-gradient(135deg,#2a1a0a,#6b3a0a);">
+            <div class="box-emoji">🥦</div>
+            <div class="box-badge">توصيل أسبوعي</div>
+          </div>
+          <div class="big-box-info">
+            <div class="box-name-en">ODDBOX</div>
+            <h2 class="box-name-ar">صندوق المنتجات الغريبة</h2>
+            <p class="box-desc">خضروات وفواكه رفضتها محلات السوبر ماركت بسبب شكلها أو حجمها، لكنها طازجة ولذيذة 100%. ندعمك بوصفات إبداعية ومدونة أسبوعية.</p>
+            <div class="box-price">من 15 دينار <span>/ أسبوعياً</span></div>
+            <div class="box-actions">
+              <button class="btn-expand" id="btn-oddbox" onclick="toggleDetails('oddbox')" aria-expanded="false">
+                <span>عرض المحتويات</span><span class="arrow-icon">▼</span>
+              </button>
+              <a href="order.html?box=oddbox" class="btn-order">🛒 اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="details-panel" id="details-oddbox">
+          <div class="details-inner">
+            <div class="details-grid">
+              <div class="detail-item"><div class="detail-icon">📅</div><div class="detail-label">تكرار</div><div class="detail-value">أسبوعي</div></div>
+              <div class="detail-item"><div class="detail-icon">🥦</div><div class="detail-label">المحتوى</div><div class="detail-value">خضار وفواكه</div></div>
+              <div class="detail-item"><div class="detail-icon">🌍</div><div class="detail-label">الهدف</div><div class="detail-value">تقليل هدر الطعام</div></div>
+            </div>
+            <div class="what-inside"><h3>📦 ما داخل الصندوق</h3>
+              <div class="items-list">
+                <span class="item-chip">🥦 خضار موسمية غير تقليدية</span>
+                <span class="item-chip">🍎 فواكه مرفوضة بصرياً</span>
+                <span class="item-chip">🌱 حزمة بذور أسبوعية</span>
+                <span class="item-chip">📖 مدونة وصفات إبداعية</span>
+                <span class="item-chip">♻️ تغليف صديق للبيئة</span>
+              </div>
+            </div>
+            <div class="note-box">🌱 <strong>ملاحظة:</strong> محتوى الصندوق يتغير أسبوعياً حسب الموسم والتوافر. كل ما بداخله طازج ومفيد رغم مظهره غير التقليدي.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FLOURISH -->
+    <div class="box-section" id="flourish">
+      <div class="big-box">
+        <div class="big-box-header">
+          <div class="big-box-visual" style="background:linear-gradient(135deg,#1a3a0a,#3a6b10);">
+            <div class="box-emoji">🌻</div>
+            <div class="box-badge">4 مرات سنوياً</div>
+          </div>
+          <div class="big-box-info">
+            <div class="box-name-en">FLOURISH</div>
+            <h2 class="box-name-ar">صندوق الازدهار</h2>
+            <p class="box-desc">أربع مرات في السنة تصلك حزمة كاملة من البذور الموسمية والأدوات والمستلزمات لتجعل حديقتك تزدهر في كل فصل.</p>
+            <div class="box-price">من 45 دينار <span>/ موسمياً</span></div>
+            <div class="box-actions">
+              <button class="btn-expand" id="btn-flourish" onclick="toggleDetails('flourish')" aria-expanded="false">
+                <span>عرض المحتويات</span><span class="arrow-icon">▼</span>
+              </button>
+              <a href="order.html?box=flourish" class="btn-order">🛒 اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="details-panel" id="details-flourish">
+          <div class="details-inner">
+            <div class="details-grid">
+              <div class="detail-item"><div class="detail-icon">📅</div><div class="detail-label">تكرار</div><div class="detail-value">موسمي (4×)</div></div>
+              <div class="detail-item"><div class="detail-icon">🌿</div><div class="detail-label">مناسب لـ</div><div class="detail-value">المبتدئين والمحترفين</div></div>
+              <div class="detail-item"><div class="detail-icon">🧴</div><div class="detail-label">المنتجات</div><div class="detail-value">طبيعية وعضوية</div></div>
+            </div>
+            <div class="what-inside"><h3>📦 ما داخل الصندوق</h3>
+              <div class="items-list">
+                <span class="item-chip">🌱 بذور مختارة موسمية</span>
+                <span class="item-chip">🟫 صواني البذور</span>
+                <span class="item-chip">💧 علبة ري</span>
+                <span class="item-chip">🧼 صابون يدوي طبيعي</span>
+                <span class="item-chip">📋 دليل الزراعة الموسمي</span>
+                <span class="item-chip">🌡️ مقياس رطوبة التربة</span>
+              </div>
+            </div>
+            <div class="note-box">🌱 <strong>ملاحظة:</strong> الصابون مصنوع يدوياً ولم يجرِ اختباره على الحيوانات. كل مكون مختار بعناية ليتلاءم مع الموسم.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- COTTAGE -->
+    <div class="box-section" id="cottage">
+      <div class="big-box">
+        <div class="big-box-header">
+          <div class="big-box-visual" style="background:linear-gradient(135deg,#3a1a4a,#7a3a8a);">
+            <div class="box-emoji">🌸</div>
+            <div class="box-badge">اشتراك شهري</div>
+          </div>
+          <div class="big-box-info">
+            <div class="box-name-en">COTTAGE</div>
+            <h2 class="box-name-ar">صندوق الكوخ</h2>
+            <p class="box-desc">جرّب أجواء الحدائق الريفية البريطانية في بيتك! صندوق شهري مليء بزهور الريف الجميلة وبطاقات المعلومات وكل ما تحتاجه.</p>
+            <div class="box-price">من 25 دينار <span>/ شهرياً</span></div>
+            <div class="box-actions">
+              <button class="btn-expand" id="btn-cottage" onclick="toggleDetails('cottage')" aria-expanded="false">
+                <span>عرض المحتويات</span><span class="arrow-icon">▼</span>
+              </button>
+              <a href="order.html?box=cottage" class="btn-order">🛒 اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="details-panel" id="details-cottage">
+          <div class="details-inner">
+            <div class="details-grid">
+              <div class="detail-item"><div class="detail-icon">📅</div><div class="detail-label">تكرار</div><div class="detail-value">شهري</div></div>
+              <div class="detail-item"><div class="detail-icon">🌸</div><div class="detail-label">نوع النباتات</div><div class="detail-value">زهور برية ريفية</div></div>
+              <div class="detail-item"><div class="detail-icon">🎯</div><div class="detail-label">المستوى</div><div class="detail-value">مناسب للجميع</div></div>
+            </div>
+            <div class="what-inside"><h3>📦 ما داخل الصندوق</h3>
+              <div class="items-list">
+                <span class="item-chip">🌼 بذور زهور برية</span>
+                <span class="item-chip">📇 بطاقات حقائق النباتات</span>
+                <span class="item-chip">🏷️ علامات تعريف البذور</span>
+                <span class="item-chip">🧵 خيوط ودعائم طبيعية</span>
+                <span class="item-chip">📖 مجلة البستنة الشهرية</span>
+                <span class="item-chip">💐 مزيج زهور موسمي مميز</span>
+              </div>
+            </div>
+            <div class="note-box">🌸 <strong>ملاحظة:</strong> كل شهر مفاجأة جديدة! محتوى الصندوق يتغير حسب الموسم لتحصل دائماً على أفضل تجربة.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CUSTOM -->
+    <div class="custom-section" id="custom">
+      <h2>🎁 صناديق مخصصة للهدايا والشركات</h2>
+      <p>هل تبحث عن هدية مميزة أو صندوق مخصص لشركتك؟ نوفر صناديق بستنة مخصصة للاشتراكات والهدايا المؤسسية.</p>
+      <a href="contact.html" class="btn-primary">📞 تواصل معنا لتخصيص صندوقك</a>
+    </div>
+  </div>
+  </main>
+
+  <footer><p>© 2025 <span>غاردنز</span> – جميع الحقوق محفوظة 🌿</p></footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

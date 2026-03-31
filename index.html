@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>غاردنز | صناديق البستنة</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" >
+  
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="nav-logo">🌿 <span>غاردنز</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">الرئيسية</a></li>
+      <li><a href="boxes.html">الصناديق</a></li>
+      <li><a href="order.html">الحجز والشراء</a></li>
+      <li><a href="combations.html">المسابقات</a></li>
+      <li><a href="survey.html">استطلاع الرأي</a></li>
+      <li><a href="chat.html">المحادثة</a></li>
+      <li><a id="toggleBtn"> الوضع الداكن</a></li>
+      <li><a href="contact.html" class="nav-cta">تواصل معنا</a></li>
+
+    </ul>
+    <button class="hamburger" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">🏠 الرئيسية</a><a href="boxes.html">📦 الصناديق</a>
+    <a href="order.html">🛒 الحجز والشراء</a><a href="competitions.html">🏆 المسابقات</a>
+    <a href="survey.html">📊 استطلاع الرأي</a><a href="chat.html">💬 المحادثة</a>
+    <a href="contact.html">📞 تواصل معنا</a>
+  </div>
+
+  <main>
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">🌱 صناديق بستنة مميزة</div>
+      <h1>اكتشف عالم <em>البستنة</em><br/>من باب بيتك</h1>
+      <p>صناديق بستنة مختارة بعناية تصلك شهرياً – بذور، أدوات، ونصائح من خبراء لتحويل أي مكان إلى حديقة مزدهرة.</p>
+      <div class="hero-btns">
+        <a href="boxes.html" class="btn-primary">استكشف الصناديق 📦</a>
+        <a href="order.html" class="btn-outline">اشترك الآن</a>
+      </div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">اكتشف المزيد</div>
+  </section>
+
+  <div class="stats">
+    <div class="stat-item"><div class="stat-num">+5,000</div><div class="stat-label">زبون سعيد</div></div>
+    <div class="stat-item"><div class="stat-num">3</div><div class="stat-label">أنواع صناديق</div></div>
+    <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">منتجات طبيعية</div></div>
+    <div class="stat-item"><div class="stat-num">6+</div><div class="stat-label">سنوات خبرة</div></div>
+  </div>
+
+  <section class="boxes-section">
+    <div class="container">
+      <div class="boxes-header">
+        <div>
+          <div class="section-tag">صناديقنا المميزة</div>
+          <h2 class="section-title">ثلاثة صناديق <em>لثلاثة أذواق</em></h2>
+          <p class="section-subtitle">من الخضروات الغريبة إلى زهور الريف – لدينا صندوق يناسب كل عاشق للطبيعة.</p>
+        </div>
+        <a href="boxes.html" class="btn-primary">عرض كل الصناديق</a>
+      </div>
+      <div class="boxes-grid">
+        <article class="box-card">
+          <div class="box-card-img">🥦</div>
+          <div class="box-card-body">
+            <h3 class="box-card-title">Oddbox – صندوق المنتجات الغريبة</h3>
+            <p class="box-card-desc">خضروات رفضتها محلات السوبر ماركت بسبب شكلها، لكنها طازجة ولذيذة. شحن أسبوعي مع بذور ووصفات.</p>
+            <a href="boxes.html#oddbox" class="box-card-link">اكتشف الصندوق ←</a>
+          </div>
+        </article>
+        <article class="box-card">
+          <div class="box-card-img">🌻</div>
+          <div class="box-card-body">
+            <h3 class="box-card-title">Flourish – صندوق الازدهار</h3>
+            <p class="box-card-desc">أربع مرات في السنة مع بذور وصواني البذور وعلبة ري وصابون طبيعي مصنوع يدوياً.</p>
+            <a href="boxes.html#flourish" class="box-card-link">اكتشف الصندوق ←</a>
+          </div>
+        </article>
+        <article class="box-card">
+          <div class="box-card-img">🌸</div>
+          <div class="box-card-body">
+            <h3 class="box-card-title">Cottage – صندوق الكوخ</h3>
+            <p class="box-card-desc">اشتراك شهري يشمل بذور الزهور البرية وبطاقات المعلومات وعلامات البذور والخيوط.</p>
+            <a href="boxes.html#cottage" class="box-card-link">اكتشف الصندوق ←</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section">
+    <div class="container">
+      <div class="section-tag">خدماتنا الإضافية</div>
+      <h2 class="section-title">أكثر من مجرد <em>صندوق</em></h2>
+      <p class="section-subtitle">نقدم تجربة بستنة متكاملة تتجاوز مجرد توصيل المنتجات.</p>
+      <div class="services-grid">
+        <div class="service-item"><div class="service-icon">📓</div><div><h3 class="service-title">دفتر النبات وملاحظات التقدم</h3><p class="service-desc">تتبع نمو نباتاتك وسجّل ملاحظاتك في دفتر مخصص لمتابعة رحلة البستنة.</p></div></div>
+        <div class="service-item"><div class="service-icon">📸</div><div><h3 class="service-title">مسابقات التصوير الفوتوغرافي</h3><p class="service-desc">شارك في مسابقاتنا الموسمية وأظهر إبداعك في تصوير حديقتك للفوز بجوائز قيمة.</p></div></div>
+        <div class="service-item"><div class="service-icon">📊</div><div><h3 class="service-title">استطلاعات الرأي الموسمية</h3><p class="service-desc">شاركنا رأيك كل موسم لنطور خدماتنا ونختار المنتجات التي تناسبك أكثر.</p></div></div>
+        <div class="service-item"><div class="service-icon">💬</div><div><h3 class="service-title">محادثات المشورة عبر الإنترنت</h3><p class="service-desc">تواصل مع خبراء البستنة مباشرة للحصول على نصائح مخصصة لحديقتك.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tips-section">
+    <div class="container">
+      <div class="section-tag">نصائح ومعلومات</div>
+      <h2 class="section-title">ابدأ رحلتك في البستنة</h2>
+      <div class="tips-grid">
+        <div class="tip-card"><h3>🌿 قائمة التحقق الشهرية</h3><p>دليل شامل لمتابعة مهام حديقتك شهرياً من الري والتسميد إلى التقليم والحصاد.</p></div>
+        <div class="tip-card"><h3>🏡 نصائح البيوت البلاستيكية</h3><p>اكتشف كيف تستخدم البيوت البلاستيكية لمد موسم الزراعة وحماية نباتاتك.</p></div>
+        <div class="tip-card"><h3>🌸 صيانة الحدائق المفتوحة</h3><p>نصائح عملية لتحويل حديقتك المفتوحة إلى مساحة خضراء مزدهرة على مدار العام.</p></div>
+        <div class="tip-card"><h3>💼 وظائف التخصصات</h3><p>هل أنت متخصص في البستنة؟ تعرف على الفرص المهنية المتاحة في مجال الزراعة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <h2>🎁 صناديق مخصصة للهدايا والشركات</h2>
+        <p>نوفر صناديق مخصصة للاشتراكات وهدايا الشركات. تواصل معنا لترتيب صندوقك المثالي.</p>
+        <div class="cta-btns">
+          <a href="contact.html" class="btn-primary">تواصل معنا الآن</a>
+          <a href="order.html" class="btn-outline">اشترك في صندوق</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>🌿 <span>غاردنز</span></h3>
+        <p>نجلب عالم البستنة إلى باب بيتك. صناديق مختارة بحب وخبرة لكل من يعشق الطبيعة.</p>
+      </div>
+      <div class="footer-col">
+        <h4>الصناديق</h4>
+        <a href="boxes.html#oddbox">Oddbox</a>
+        <a href="boxes.html#flourish">Flourish</a>
+        <a href="boxes.html#cottage">Cottage</a>
+        <a href="contact.html">صناديق مخصصة</a>
+      </div>
+      <div class="footer-col">
+        <h4>الموقع</h4>
+        <a href="index.html">الرئيسية</a>
+        <a href="order.html">الحجز والشراء</a>
+        <a href="competitions.html">المسابقات</a>
+        <a href="survey.html">استطلاع الرأي</a>
+      </div>
+      <div class="footer-col">
+        <h4>التواصل</h4>
+        <a href="chat.html">المحادثة المباشرة</a>
+        <a href="contact.html">اتصل بنا</a>
+        <a href="mailto:info@gardens.jo">bodymqabany@gmail.com</a>
+        <a href="tel:+96279999999">0770030241</a>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 <span>غاردنز</span> – جميع الحقوق محفوظة 🌿</p></div>
+  </footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
